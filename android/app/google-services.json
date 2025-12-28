@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "670904498277",
+    "project_id": "degesh-76e77",
+    "storage_bucket": "degesh-76e77.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:670904498277:android:13cf4f4a0d486447612e8c",
+        "android_client_info": {
+          "package_name": "com.DeGeshmedinfo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXhm0urkSXGGzMLrINr1lPkz2py8GqUiQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
